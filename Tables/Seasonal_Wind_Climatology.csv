@@ -1,0 +1,17 @@
+﻿Season,Season_definition,Platform,N_hours,N_speed,Mean_speed_ms,Median_speed_ms,P95_speed_ms,Maximum_speed_ms,N_direction,Circular_mean_direction_deg,N_gust,Mean_gust_ms,Maximum_gust_ms
+Winter,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,ERA5-Land,54144,54144,5.61482887,5.34010000,10.43648000,17.40080000,54144,279.37016505,0,,
+Winter,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,NASA POWER,54144,54144,6.05629303,5.82000000,11.20000000,19.23000000,54144,287.73619048,0,,
+Winter,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,Open-Meteo,54144,54144,5.11547115,4.80000000,9.71000000,17.06000000,54144,279.14667974,54144,7.93773456,26.40000000
+Winter,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,Visual Crossing,54144,54144,5.04139833,4.69444400,9.88888889,26.19444400,54144,275.35020245,54144,7.97466427,26.38888900
+Spring,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,ERA5-Land,55200,55200,5.54150552,5.34805000,9.78351500,16.69950000,55200,57.13239801,0,,
+Spring,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,NASA POWER,55200,55200,5.42580054,5.17000000,9.80000000,16.48000000,55200,30.98185198,0,,
+Spring,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,Open-Meteo,55200,55200,5.15641377,4.96000000,9.30000000,16.37000000,55200,53.63383577,55200,8.23410326,25.10000000
+Spring,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,Visual Crossing,55200,55200,5.14824323,5.00000000,9.50000000,28.00000000,55200,47.91298511,55200,8.28113979,25.11111100
+Summer,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,ERA5-Land,55200,55200,4.25433867,4.19490000,7.52010500,14.37980000,55200,46.98628834,0,,
+Summer,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,NASA POWER,55200,55200,4.10717301,3.94000000,7.49000000,14.10000000,55200,43.11248521,0,,
+Summer,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,Open-Meteo,55200,55200,4.00348859,3.89000000,7.20000000,13.86000000,55200,47.10765263,55200,6.68175725,21.80000000
+Summer,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,Visual Crossing,55200,55200,4.02583733,4.00000000,7.50000000,20.00000000,55200,41.75522802,55200,6.72430103,21.80555556
+Autumn,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,ERA5-Land,54600,54600,4.69304010,4.55440000,8.26061500,16.20690000,54600,82.58777596,0,,
+Autumn,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,NASA POWER,54600,54600,4.84634853,4.62000000,8.89000000,15.93000000,54600,44.27816815,0,,
+Autumn,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,Open-Meteo,54600,54600,4.28177070,4.12000000,7.63000000,14.47000000,54600,72.51205421,54600,6.91223443,25.40000000
+Autumn,Winter=Dec-Feb; Spring=Mar-May; Summer=Jun-Aug; Autumn=Sep-Nov,Visual Crossing,54600,54600,4.24300161,4.11111100,7.69444444,32.00000000,54600,70.42801919,54600,6.94936813,25.38888900

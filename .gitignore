@@ -1,0 +1,41 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Temporary and log files
+*.tmp
+*.temp
+*.log
+*.bak
+*.old
+
+# Secrets and API credentials
+.env
+.env.*
+!.env.example
+*api_key*
+*apikey*
+*secret*
+*credentials*
+
+# Git local files
